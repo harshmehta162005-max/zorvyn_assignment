@@ -1,0 +1,18 @@
+﻿  console.log
+    Γùç injected env (3) from .env // tip: Γùê encrypted .env [www.dotenvx.com]
+
+      at _log (node_modules/dotenv/lib/main.js:131:11)
+
+  console.log
+    Γùç injected env (3) from .env // tip: Γîÿ suppress logs { quiet: true }
+
+      at _log (node_modules/dotenv/lib/main.js:131:11)
+
+[0mPOST /api/auth/login [32m200[0m 177.722 ms - 300[0m
+[0mPOST /api/auth/login [32m200[0m 122.100 ms - 305[0m
+[0mPOST /api/auth/login [32m200[0m 112.002 ms - 300[0m
+[0mPOST /api/auth/login [33m401[0m 112.427 ms - 53[0m
+[0mPOST /api/users [32m201[0m 131.848 ms - 234[0m
+[0mPOST /api/users [33m403[0m 3.633 ms - 64[0m
+[0mPATCH /api/users/3 [32m200[0m 21.776 ms - 236[0m
+[0mPOST /api/auth/login [33m401[0m 3.069 ms - 52[0m
